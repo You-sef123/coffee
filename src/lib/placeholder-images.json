@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-cafe",
+      "description": "Elegant and warm interior of a modern coffee shop.",
+      "imageUrl": "https://images.unsplash.com/photo-1494346480775-936a9f0d0877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY2MTIxMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "about-story",
+      "description": "Close-up of a barista making coffee with latte art.",
+      "imageUrl": "https://images.unsplash.com/photo-1522659516672-189a712c29af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBtYWtpbmd8ZW58MHx8fHwxNzY2MTUwMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee making"
+    },
+    {
+      "id": "about-hospitality",
+      "description": "Serving traditional Arabic coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1683490486332-78dd77c63f11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcmFiJTIwaG9zcGl0YWxpdHl8ZW58MHx8fHwxNzY2MTUwMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arab hospitality"
+    },
+    {
+      "id": "menu-hot-coffee",
+      "description": "A steaming cup of cappuccino.",
+      "imageUrl": "https://images.unsplash.com/photo-1518057111178-44a106bad636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3QlMjBjb2ZmZWV8ZW58MHx8fHwxNzY2MTUwMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot coffee"
+    },
+    {
+      "id": "menu-cold-coffee",
+      "description": "A refreshing iced latte in a tall glass.",
+      "imageUrl": "https://images.unsplash.com/photo-1584286595398-a59f21d313f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xkJTIwY29mZmVlfGVufDB8fHx8MTc2NjE1MDM2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cold coffee"
+    },
+    {
+      "id": "menu-arabic-coffee",
+      "description": "Traditional Arabic coffee pot (dallah) with small cups.",
+      "imageUrl": "https://images.unsplash.com/photo-1564624171349-46ed471bf4e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcmFiaWMlMjBjb2ZmZWV8ZW58MHx8fHwxNzY2MTUwMzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arabic coffee"
+    },
+    {
+      "id": "menu-dessert",
+      "description": "A slice of delicious date cake.",
+      "imageUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNzZXJ0fGVufDB8fHx8MTc2NjE1MDM2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dessert"
+    },
+    {
+      "id": "contact-map",
+      "description": "A stylized map of a city showing a location.",
+      "imageUrl": "https://images.unsplash.com/photo-1619468129361-605ebea04b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2NjExMDAxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
