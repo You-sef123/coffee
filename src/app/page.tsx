@@ -8,23 +8,23 @@ import { ArrowLeft } from 'lucide-react';
 const featuredItems = [
   {
     id: '1',
-    name: 'قهوة عربية تقليدية',
-    description: 'مزيج فاخر من أجود أنواع البن المحمص بإتقان.',
-    price: '٢٥ ريال',
+    name: 'Traditional Arabic Coffee',
+    description: 'A luxurious blend of the finest roasted coffee beans.',
+    price: 'SAR 25',
     image: PlaceHolderImages.find(p => p.id === 'menu-arabic-coffee'),
   },
   {
     id: '2',
-    name: 'كابتشينو بالبندق',
-    description: 'مزيج كريمي من الإسبريسو والحليب مع نكهة البندق الغنية.',
-    price: '٢٢ ريال',
+    name: 'Hazelnut Cappuccino',
+    description: 'A creamy blend of espresso and milk with a rich hazelnut flavor.',
+    price: 'SAR 22',
     image: PlaceHolderImages.find(p => p.id === 'menu-hot-coffee'),
   },
   {
     id: '3',
-    name: 'كيكة التمر',
-    description: 'كيكة غنية بالتمر الفاخر مع صلصة الكراميل والجوز.',
-    price: '٣٠ ريال',
+    name: 'Date Cake',
+    description: 'A rich cake made with premium dates, with caramel sauce and walnuts.',
+    price: 'SAR 30',
     image: PlaceHolderImages.find(p => p.id === 'menu-dessert'),
   },
 ];
@@ -38,22 +38,22 @@ export default function Home() {
         className="relative flex h-[80vh] w-full flex-col items-center justify-center bg-cover bg-center bg-no-repeat parallax"
         style={{backgroundImage: `url(${heroImage?.imageUrl})`}}
         data-ai-hint={heroImage?.imageHint}
-        aria-label="داخل مقهى أنيق مع إضاءة دافئة"
+        aria-label="Inside an elegant cafe with warm lighting"
       >
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 container mx-auto px-4 text-center text-white">
           <h1 className="text-4xl font-headline text-primary-foreground drop-shadow-lg md:text-6xl lg:text-7xl">
-            قهوة عربية أصيلة، تجربة لا تُنسى
+            Authentic Arabica Coffee, an Unforgettable Experience
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl font-body text-primary-foreground/90">
-            حيث يلتقي التراث بالحداثة في كل فنجان.
+            Where heritage meets modernity in every cup.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="font-headline">
-              <Link href="/menu">تصفح القائمة</Link>
+              <Link href="/menu">Browse Menu</Link>
             </Button>
             <Button asChild size="lg" variant="secondary" className="font-headline">
-              <Link href="/contact">زرنا اليوم</Link>
+              <Link href="/contact">Visit Us Today</Link>
             </Button>
           </div>
         </div>
@@ -64,14 +64,14 @@ export default function Home() {
           <div className="grid gap-8 md:grid-cols-2 md:gap-12 items-center">
             <div className="space-y-4 text-center md:text-right">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                قصتنا: شغف يروى
+                Our Story: A Passion Told
               </h2>
               <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                في "قهوة عربية"، نحن لا نقدم القهوة فقط، بل نروي حكاية تمتد جذورها في عمق التقاليد العربية العريقة. بدأت رحلتنا من شغف بجمع أجود حبات البن وتقديمها بطريقة عصرية تحافظ على أصالتها. كل فنجان هو دعوة لتذوق كرم الضيافة العربية.
+                At "Arabica Coffee", we don't just serve coffee, we tell a story rooted in the deep-seated traditions of Arabia. Our journey began with a passion for collecting the finest coffee beans and presenting them in a modern way that preserves their authenticity. Every cup is an invitation to taste the generosity of Arab hospitality.
               </p>
               <Button asChild variant="link" className="text-lg font-headline group">
                 <Link href="/about">
-                  اكتشف المزيد
+                  Discover More
                   <ArrowLeft className="mr-2 h-5 w-5 transition-transform group-hover:-translate-x-1" />
                 </Link>
               </Button>
@@ -81,7 +81,7 @@ export default function Home() {
                 src={PlaceHolderImages.find(p => p.id === 'about-story')?.imageUrl || '/placeholder.svg'}
                 width={550}
                 height={310}
-                alt="عملية صنع القهوة"
+                alt="Coffee making process"
                 data-ai-hint={PlaceHolderImages.find(p => p.id === 'about-story')?.imageHint}
                 className="rounded-xl object-cover shadow-xl"
               />
@@ -94,9 +94,9 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <div className="space-y-2">
-              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">من قائمة طعامنا</h2>
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">From Our Menu</h2>
               <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                نخبة من أشهى المشروبات والحلويات التي أعددناها خصيصاً لترضي ذائقتكم.
+                A selection of the most delicious drinks and desserts that we have prepared especially to satisfy your taste.
               </p>
             </div>
           </div>
@@ -122,7 +122,7 @@ export default function Home() {
                 <CardFooter className="flex justify-between items-center p-6 pt-0">
                   <span className="text-lg font-bold text-primary">{item.price}</span>
                   <Button asChild variant="outline">
-                    <Link href="/menu">اطلب الآن</Link>
+                    <Link href="/menu">Order Now</Link>
                   </Button>
                 </CardFooter>
               </Card>

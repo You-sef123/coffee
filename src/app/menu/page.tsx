@@ -6,27 +6,27 @@ import { Button } from "@/components/ui/button";
 
 const menuData = {
   hot: [
-    { name: 'إسبريسو', description: 'جرعة مركزة من القهوة النقية.', price: '12 ريال', imageId: 'menu-hot-coffee' },
-    { name: 'كابتشينو', description: 'إسبريسو مع حليب مبخر ورغوة غنية.', price: '18 ريال', imageId: 'menu-hot-coffee' },
-    { name: 'لاتيه', description: 'إسبريسو مع كمية وافرة من الحليب المبخر.', price: '18 ريال', imageId: 'menu-hot-coffee' },
-    { name: 'أمريكانو', description: 'إسبريسو مخفف بالماء الساخن.', price: '15 ريال', imageId: 'menu-hot-coffee' },
+    { name: 'Espresso', description: 'A concentrated shot of pure coffee.', price: 'SAR 12', imageId: 'menu-hot-coffee' },
+    { name: 'Cappuccino', description: 'Espresso with steamed milk and rich foam.', price: 'SAR 18', imageId: 'menu-hot-coffee' },
+    { name: 'Latte', description: 'Espresso with a generous amount of steamed milk.', price: 'SAR 18', imageId: 'menu-hot-coffee' },
+    { name: 'Americano', description: 'Espresso diluted with hot water.', price: 'SAR 15', imageId: 'menu-hot-coffee' },
   ],
   cold: [
-    { name: 'آيس لاتيه', description: 'إسبريسو وحليب بارد مع مكعبات الثلج.', price: '20 ريال', imageId: 'menu-cold-coffee' },
-    { name: 'سبانش لاتيه بارد', description: 'مزيج حلو وكريمي من الإسبريسو والحليب المكثف.', price: '24 ريال', imageId: 'menu-cold-coffee' },
-    { name: 'كولد برو', description: 'قهوة منقوعة ببطء في الماء البارد لنكهة ناعمة.', price: '22 ريال', imageId: 'menu-cold-coffee' },
-    { name: 'موكا فرابيه', description: 'مزيج مثلج من القهوة والشوكولاتة والحليب.', price: '26 ريال', imageId: 'menu-cold-coffee' },
+    { name: 'Iced Latte', description: 'Espresso and cold milk with ice cubes.', price: 'SAR 20', imageId: 'menu-cold-coffee' },
+    { name: 'Iced Spanish Latte', description: 'A sweet and creamy mixture of espresso and condensed milk.', price: 'SAR 24', imageId: 'menu-cold-coffee' },
+    { name: 'Cold Brew', description: 'Coffee slowly steeped in cold water for a smooth flavor.', price: 'SAR 22', imageId: 'menu-cold-coffee' },
+    { name: 'Mocha Frappe', description: 'An iced blend of coffee, chocolate, and milk.', price: 'SAR 26', imageId: 'menu-cold-coffee' },
   ],
   arabic: [
-    { name: 'دلة قهوة عربية', description: 'قهوة عربية تقليدية تقدم في دلة تكفي عدة أشخاص.', price: '45 ريال', imageId: 'menu-arabic-coffee' },
-    { name: 'فنجان قهوة عربية', description: 'فنجان من القهوة العربية الأصيلة مع حبات التمر.', price: '10 ريال', imageId: 'menu-arabic-coffee' },
-    { name: 'قهوة سعودية بالهيل', description: 'قهوة شقراء بنكهة الهيل والزعفران.', price: '50 ريال (دلة)', imageId: 'menu-arabic-coffee' },
+    { name: 'Arabic Coffee Dallah', description: 'Traditional Arabic coffee served in a Dallah for several people.', price: 'SAR 45', imageId: 'menu-arabic-coffee' },
+    { name: 'Arabic Coffee Finjan', description: 'A cup of authentic Arabic coffee with dates.', price: 'SAR 10', imageId: 'menu-arabic-coffee' },
+    { name: 'Saudi Coffee with Cardamom', description: 'Blonde coffee with cardamom and saffron flavor.', price: 'SAR 50 (Dallah)', imageId: 'menu-arabic-coffee' },
   ],
   desserts: [
-    { name: 'كيكة التمر', description: 'كيكة غنية بالتمر مع صلصة الكراميل الدافئة.', price: '28 ريال', imageId: 'menu-dessert' },
-    { name: 'تشيز كيك بالبستاشيو', description: 'طبقة كريمية من الجبن مع قاعدة بسكويت ونكهة الفستق.', price: '32 ريال', imageId: 'menu-dessert' },
-    { name: 'حنيني', description: 'حلوى شعبية من التمر والدقيق البر مع لمسة عصرية.', price: '25 ريال', imageId: 'menu-dessert' },
-    { name: 'بقلاوة تركية', description: 'طبقات رقيقة من العجين محشوة بالمكسرات ومشبعة بالقطر.', price: '20 ريال', imageId: 'menu-dessert' },
+    { name: 'Date Cake', description: 'A rich cake with dates and warm caramel sauce.', price: 'SAR 28', imageId: 'menu-dessert' },
+    { name: 'Pistachio Cheesecake', description: 'A creamy cheese layer with a biscuit base and pistachio flavor.', price: 'SAR 32', imageId: 'menu-dessert' },
+    { name: 'Haneeni', description: 'A popular dessert of dates and brown flour with a modern twist.', price: 'SAR 25', imageId: 'menu-dessert' },
+    { name: 'Turkish Baklava', description: 'Thin layers of dough stuffed with nuts and saturated with syrup.', price: 'SAR 20', imageId: 'menu-dessert' },
   ],
 };
 
@@ -64,19 +64,19 @@ export default function MenuPage() {
       <div className="container">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-6xl font-headline text-primary">
-            قائمة طعامنا
+            Our Menu
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-muted-foreground">
-            استكشف مجموعتنا المختارة من القهوة والحلويات المصنوعة بحب وشغف.
+            Explore our selection of coffee and desserts made with love and passion.
           </p>
         </div>
 
         <Tabs defaultValue="hot" className="w-full" dir="rtl">
           <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 h-auto">
-            <TabsTrigger value="hot" className="py-3 text-lg font-headline">القهوة الساخنة</TabsTrigger>
-            <TabsTrigger value="cold" className="py-3 text-lg font-headline">القهوة الباردة</TabsTrigger>
-            <TabsTrigger value="arabic" className="py-3 text-lg font-headline">القهوة العربية</TabsTrigger>
-            <TabsTrigger value="desserts" className="py-3 text-lg font-headline">الحلويات</TabsTrigger>
+            <TabsTrigger value="hot" className="py-3 text-lg font-headline">Hot Coffee</TabsTrigger>
+            <TabsTrigger value="cold" className="py-3 text-lg font-headline">Cold Coffee</TabsTrigger>
+            <TabsTrigger value="arabic" className="py-3 text-lg font-headline">Arabic Coffee</TabsTrigger>
+            <TabsTrigger value="desserts" className="py-3 text-lg font-headline">Desserts</TabsTrigger>
           </TabsList>
           
           <TabsContent value="hot" className="mt-8">

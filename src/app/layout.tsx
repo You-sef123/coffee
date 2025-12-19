@@ -6,8 +6,8 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'قهوة عربية - Qahwa Arabiya',
-  description: 'مقهى عصري يقدم تجربة قهوة عربية فاخرة وأصيلة. حيث يلتقي التراث بالحداثة.',
+  title: 'Arabica Coffee | قهوة عربية',
+  description: 'A modern café serving a luxurious and authentic Arabic coffee experience. Where heritage meets modernity.',
 };
 
 export default function RootLayout({

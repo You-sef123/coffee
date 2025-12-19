@@ -18,9 +18,9 @@ import { useToast } from "@/hooks/use-toast";
 import { submitContactForm } from "@/lib/actions";
 
 const formSchema = z.object({
-  name: z.string().min(2, { message: "يجب أن يتكون الاسم من حرفين على الأقل." }),
-  email: z.string().email({ message: "الرجاء إدخال بريد إلكتروني صالح." }),
-  message: z.string().min(10, { message: "يجب أن تتكون الرسالة من 10 أحرف على الأقل." }),
+  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
+  email: z.string().email({ message: "Please enter a valid email." }),
+  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
 });
 
 export function ContactForm() {
@@ -39,8 +39,8 @@ export function ContactForm() {
       const result = await submitContactForm(values);
       if (result.success) {
         toast({
-          title: "تم إرسال الرسالة بنجاح",
-          description: "شكراً لتواصلك معنا، سنرد عليك في أقرب وقت ممكن.",
+          title: "Message sent successfully",
+          description: "Thank you for contacting us, we will get back to you as soon as possible.",
         });
         form.reset();
       } else {
@@ -49,8 +49,8 @@ export function ContactForm() {
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "حدث خطأ ما",
-        description: "لم نتمكن من إرسال رسالتك. الرجاء المحاولة مرة أخرى.",
+        title: "Something went wrong",
+        description: "We could not send your message. Please try again.",
       });
     }
   }
@@ -63,9 +63,9 @@ export function ContactForm() {
           name="name"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>الاسم</FormLabel>
+              <FormLabel>Name</FormLabel>
               <FormControl>
-                <Input placeholder="اسمك الكامل" {...field} />
+                <Input placeholder="Your full name" {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -76,7 +76,7 @@ export function ContactForm() {
           name="email"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>البريد الإلكتروني</FormLabel>
+              <FormLabel>Email</FormLabel>
               <FormControl>
                 <Input placeholder="example@email.com" {...field} />
               </FormControl>
@@ -89,10 +89,10 @@ export function ContactForm() {
           name="message"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>رسالتك</FormLabel>
+              <FormLabel>Your message</FormLabel>
               <FormControl>
                 <Textarea
-                  placeholder="اكتب رسالتك هنا..."
+                  placeholder="Type your message here..."
                   className="min-h-[120px]"
                   {...field}
                 />
@@ -102,7 +102,7 @@ export function ContactForm() {
           )}
         />
         <Button type="submit" className="w-full font-headline text-lg" disabled={form.formState.isSubmitting}>
-          {form.formState.isSubmitting ? "جار الإرسال..." : "إرسال"}
+          {form.formState.isSubmitting ? "Sending..." : "Send"}
         </Button>
       </form>
     </Form>

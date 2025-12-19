@@ -11,10 +11,10 @@ export default function AboutPage() {
       <header className="py-16 md:py-24 text-center bg-secondary">
         <div className="container">
           <h1 className="text-4xl md:text-6xl font-headline text-primary">
-            عن قهوة عربية
+            About Arabica Coffee
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-muted-foreground">
-            رحلة من الشغف والتقاليد والجودة في كل فنجان.
+            A journey of passion, tradition, and quality in every cup.
           </p>
         </div>
       </header>
@@ -22,19 +22,19 @@ export default function AboutPage() {
       <section className="py-16 md:py-24">
         <div className="container grid md:grid-cols-2 gap-12 items-center">
           <div className="order-2 md:order-1 space-y-6">
-            <h2 className="text-3xl md:text-4xl font-headline text-primary">قصتنا: جذور وأصالة</h2>
+            <h2 className="text-3xl md:text-4xl font-headline text-primary">Our Story: Roots and Authenticity</h2>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              وُلدت "قهوة عربية" من حلم بسيط: إعادة إحياء طقوس القهوة العربية الأصيلة وتقديمها للعالم برؤية عصرية. بدأت رحلتنا في البحث عن أجود أنواع البن من أفضل المزارع حول العالم، وتعلم أسرار التحميص المثالي الذي يبرز النكهات الفريدة لكل حبة.
+              "Arabica Coffee" was born from a simple dream: to revive the authentic rituals of Arabic coffee and present them to the world with a modern vision. Our journey began by searching for the finest coffee beans from the best farms around the world, and learning the secrets of the perfect roast that highlights the unique flavors of each bean.
             </p>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              نحن نؤمن بأن القهوة ليست مجرد مشروب، بل هي تجربة ثقافية تجمع الناس. في مقهانا، كل ركن مصمم ليوفر أجواء دافئة ومرحبة، تعكس كرم الضيافة العربية التي نفخر بها.
+              We believe that coffee is not just a drink, but a cultural experience that brings people together. In our cafe, every corner is designed to provide a warm and welcoming atmosphere, reflecting the Arab hospitality we are proud of.
             </p>
           </div>
           {storyImage && (
             <div className="order-1 md:order-2">
               <Image
                 src={storyImage.imageUrl}
-                alt="باريستا يعد القهوة بحب"
+                alt="Barista making coffee with love"
                 width={550}
                 height={550}
                 className="rounded-xl shadow-lg object-cover aspect-square"
@@ -48,29 +48,29 @@ export default function AboutPage() {
       <section className="py-16 md:py-24 bg-secondary">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-headline text-primary">قيمنا الأساسية</h2>
-            <p className="mt-2 text-lg text-muted-foreground">ما نؤمن به ونسعى لتحقيقه كل يوم.</p>
+            <h2 className="text-3xl md:text-4xl font-headline text-primary">Our Core Values</h2>
+            <p className="mt-2 text-lg text-muted-foreground">What we believe in and strive for every day.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div className="p-6">
               <Award className="mx-auto h-12 w-12 text-primary mb-4"/>
-              <h3 className="text-2xl font-headline mb-2">الجودة أولاً</h3>
+              <h3 className="text-2xl font-headline mb-2">Quality First</h3>
               <p className="text-foreground/70">
-                نلتزم باختيار أفضل المكونات، من حبة البن إلى آخر قطرة حليب، لنضمن لكم تجربة لا تضاهى.
+                We are committed to selecting the best ingredients, from the coffee bean to the last drop of milk, to ensure an unparalleled experience.
               </p>
             </div>
             <div className="p-6">
               <Coffee className="mx-auto h-12 w-12 text-primary mb-4"/>
-              <h3 className="text-2xl font-headline mb-2">شغف بالقهوة</h3>
+              <h3 className="text-2xl font-headline mb-2">Passion for Coffee</h3>
               <p className="text-foreground/70">
-                القهوة هي شغفنا. فريقنا من خبراء صناعة القهوة يكرسون وقتهم لإعداد فنجان مثالي في كل مرة.
+                Coffee is our passion. Our team of expert baristas dedicate their time to preparing the perfect cup every time.
               </p>
             </div>
             <div className="p-6">
               <Heart className="mx-auto h-12 w-12 text-primary mb-4"/>
-              <h3 className="text-2xl font-headline mb-2">الضيافة العربية</h3>
+              <h3 className="text-2xl font-headline mb-2">Arab Hospitality</h3>
               <p className="text-foreground/70">
-                نستقبلكم بقلوب مفتوحة وأجواء ترحيبية، تماماً كما تقتضي تقاليدنا العريقة في كرم الضيافة.
+                We welcome you with open hearts and a welcoming atmosphere, just as our ancient traditions of hospitality dictate.
               </p>
             </div>
           </div>
@@ -83,7 +83,7 @@ export default function AboutPage() {
              <div>
               <Image
                 src={hospitalityImage.imageUrl}
-                alt="تقديم القهوة العربية التقليدية"
+                alt="Serving traditional Arabic coffee"
                 width={550}
                 height={550}
                 className="rounded-xl shadow-lg object-cover aspect-square"
@@ -92,12 +92,12 @@ export default function AboutPage() {
             </div>
           )}
           <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-headline text-primary">دعوة لتجربة فريدة</h2>
+            <h2 className="text-3xl md:text-4xl font-headline text-primary">An Invitation to a Unique Experience</h2>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              ندعوكم لزيارتنا وتجربة "قهوة عربية" بأنفسكم. سواء كنتم تبحثون عن مكان هادئ للعمل، أو لقاء ودي مع الأصدقاء، أو مجرد الاستمتاع بفنجان قهوة يعد بمزاج، فإن أبوابنا مفتوحة لكم دائمًا.
+              We invite you to visit us and experience "Arabica Coffee" for yourself. Whether you are looking for a quiet place to work, a friendly meeting with friends, or just to enjoy a cup of coffee that sets the mood, our doors are always open to you.
             </p>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              أهلاً وسهلاً بكم في بيتكم الثاني.
+              Welcome to your second home.
             </p>
           </div>
         </div>

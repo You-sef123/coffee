@@ -24,8 +24,8 @@ export default function Header() {
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
           <Coffee className="h-7 w-7 text-primary" />
-          <span className="font-headline text-2xl font-bold text-primary">
-            قهوة عربية
+          <span className="font-headline text-xl font-bold text-primary">
+            Arabica Coffee | قهوة عربية
           </span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -55,8 +55,8 @@ export default function Header() {
               <div className="flex justify-between items-center mb-8">
                 <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Coffee className="h-7 w-7 text-primary" />
-                  <span className="font-headline text-2xl font-bold text-primary">
-                    قهوة عربية
+                  <span className="font-headline text-xl font-bold text-primary">
+                    Arabica Coffee | قهوة عربية
                   </span>
                 </Link>
                 <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(false)}>

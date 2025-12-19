@@ -21,7 +21,7 @@ export async function submitContactForm(
   if (!parsed.success) {
     return {
       success: false,
-      message: "البيانات المدخلة غير صالحة.",
+      message: "Invalid data entered.",
     };
   }
 
@@ -35,6 +35,6 @@ export async function submitContactForm(
   
   return {
     success: true,
-    message: "تم استلام رسالتك بنجاح!",
+    message: "Your message has been received successfully!",
   };
 }
