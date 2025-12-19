@@ -16,15 +16,60 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { submitContactForm } from "@/lib/actions";
+import { useLanguage } from "@/context/language-context";
 
-const formSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email." }),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
-});
+
+const formSchemas = {
+  en: z.object({
+    name: z.string().min(2, { message: "Name must be at least 2 characters." }),
+    email: z.string().email({ message: "Please enter a valid email." }),
+    message: z.string().min(10, { message: "Message must be at least 10 characters." }),
+  }),
+  ar: z.object({
+    name: z.string().min(2, { message: "يجب أن يكون الاسم 2 أحرف على الأقل." }),
+    email: z.string().email({ message: "يرجى إدخال بريد إلكتروني صحيح." }),
+    message: z.string().min(10, { message: "يجب أن تكون الرسالة 10 أحرف على الأقل." }),
+  }),
+};
+
+const content = {
+    en: {
+        name: "Name",
+        namePlaceholder: "Your full name",
+        email: "Email",
+        emailPlaceholder: "example@email.com",
+        message: "Your message",
+        messagePlaceholder: "Type your message here...",
+        send: "Send",
+        sending: "Sending...",
+        successTitle: "Message sent successfully",
+        successDescription: "Thank you for contacting us, we will get back to you as soon as possible.",
+        errorTitle: "Something went wrong",
+        errorDescription: "We could not send your message. Please try again."
+    },
+    ar: {
+        name: "الاسم",
+        namePlaceholder: "اسمك الكامل",
+        email: "البريد الإلكتروني",
+        emailPlaceholder: "example@email.com",
+        message: "رسالتك",
+        messagePlaceholder: "اكتب رسالتك هنا...",
+        send: "إرسال",
+        sending: "جار الإرسال...",
+        successTitle: "تم إرسال الرسالة بنجاح",
+        successDescription: "شكرًا لتواصلك معنا، سنرد عليك في أقرب وقت ممكن.",
+        errorTitle: "حدث خطأ ما",
+        errorDescription: "لم نتمكن من إرسال رسالتك. يرجى المحاولة مرة أخرى."
+    }
+}
+
 
 export function ContactForm() {
+  const { language } = useLanguage();
+  const c = content[language];
+  const formSchema = formSchemas[language];
   const { toast } = useToast();
+
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -39,8 +84,8 @@ export function ContactForm() {
       const result = await submitContactForm(values);
       if (result.success) {
         toast({
-          title: "Message sent successfully",
-          description: "Thank you for contacting us, we will get back to you as soon as possible.",
+          title: c.successTitle,
+          description: c.successDescription,
         });
         form.reset();
       } else {
@@ -49,8 +94,8 @@ export function ContactForm() {
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "Something went wrong",
-        description: "We could not send your message. Please try again.",
+        title: c.errorTitle,
+        description: c.errorDescription,
       });
     }
   }
@@ -63,9 +108,9 @@ export function ContactForm() {
           name="name"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Name</FormLabel>
+              <FormLabel>{c.name}</FormLabel>
               <FormControl>
-                <Input placeholder="Your full name" {...field} />
+                <Input placeholder={c.namePlaceholder} {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -76,9 +121,9 @@ export function ContactForm() {
           name="email"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Email</FormLabel>
+              <FormLabel>{c.email}</FormLabel>
               <FormControl>
-                <Input placeholder="example@email.com" {...field} />
+                <Input placeholder={c.emailPlaceholder} {...field} dir="ltr" />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -89,10 +134,10 @@ export function ContactForm() {
           name="message"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Your message</FormLabel>
+              <FormLabel>{c.message}</FormLabel>
               <FormControl>
                 <Textarea
-                  placeholder="Type your message here..."
+                  placeholder={c.messagePlaceholder}
                   className="min-h-[120px]"
                   {...field}
                 />
@@ -102,7 +147,7 @@ export function ContactForm() {
           )}
         />
         <Button type="submit" className="w-full font-headline text-lg" disabled={form.formState.isSubmitting}>
-          {form.formState.isSubmitting ? "Sending..." : "Send"}
+          {form.formState.isSubmitting ? c.sending : c.send}
         </Button>
       </form>
     </Form>
