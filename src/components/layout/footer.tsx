@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start space-y-4 md:col-span-2">
             <Link href="/" className="flex items-center gap-2" prefetch={false}>
               <Coffee className="h-8 w-8" />
-              <span className="font-headline text-2xl font-bold">قهوة العربي</span>
+              <span className="font-headline text-2xl font-bold">قهوة عربية</span>
             </Link>
             <p className="max-w-xs text-center md:text-right text-primary-foreground/80">
               ملاذ لعشاق القهوة الأصيلة، حيث كل فنجان يحكي قصة.
@@ -40,7 +40,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-primary-foreground/20 pt-6 text-center text-sm text-primary-foreground/60">
-          <p>&copy; {new Date().getFullYear()} قهوة العربي. جميع الحقوق محفوظة.</p>
+          <p>&copy; {new Date().getFullYear()} قهوة عربية. جميع الحقوق محفوظة.</p>
         </div>
       </div>
     </footer>

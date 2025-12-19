@@ -11,7 +11,7 @@ export default function AboutPage() {
       <header className="py-16 md:py-24 text-center bg-secondary">
         <div className="container">
           <h1 className="text-4xl md:text-6xl font-headline text-primary">
-            عن قهوة العربي
+            عن قهوة عربية
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-muted-foreground">
             رحلة من الشغف والتقاليد والجودة في كل فنجان.
@@ -24,7 +24,7 @@ export default function AboutPage() {
           <div className="order-2 md:order-1 space-y-6">
             <h2 className="text-3xl md:text-4xl font-headline text-primary">قصتنا: جذور وأصالة</h2>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              وُلدت "قهوة العربي" من حلم بسيط: إعادة إحياء طقوس القهوة العربية الأصيلة وتقديمها للعالم برؤية عصرية. بدأت رحلتنا في البحث عن أجود أنواع البن من أفضل المزارع حول العالم، وتعلم أسرار التحميص المثالي الذي يبرز النكهات الفريدة لكل حبة.
+              وُلدت "قهوة عربية" من حلم بسيط: إعادة إحياء طقوس القهوة العربية الأصيلة وتقديمها للعالم برؤية عصرية. بدأت رحلتنا في البحث عن أجود أنواع البن من أفضل المزارع حول العالم، وتعلم أسرار التحميص المثالي الذي يبرز النكهات الفريدة لكل حبة.
             </p>
             <p className="text-lg text-foreground/80 leading-relaxed">
               نحن نؤمن بأن القهوة ليست مجرد مشروب، بل هي تجربة ثقافية تجمع الناس. في مقهانا، كل ركن مصمم ليوفر أجواء دافئة ومرحبة، تعكس كرم الضيافة العربية التي نفخر بها.
@@ -94,7 +94,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl font-headline text-primary">دعوة لتجربة فريدة</h2>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              ندعوكم لزيارتنا وتجربة "قهوة العربي" بأنفسكم. سواء كنتم تبحثون عن مكان هادئ للعمل، أو لقاء ودي مع الأصدقاء، أو مجرد الاستمتاع بفنجان قهوة يعد بمزاج، فإن أبوابنا مفتوحة لكم دائمًا.
+              ندعوكم لزيارتنا وتجربة "قهوة عربية" بأنفسكم. سواء كنتم تبحثون عن مكان هادئ للعمل، أو لقاء ودي مع الأصدقاء، أو مجرد الاستمتاع بفنجان قهوة يعد بمزاج، فإن أبوابنا مفتوحة لكم دائمًا.
             </p>
             <p className="text-lg text-foreground/80 leading-relaxed">
               أهلاً وسهلاً بكم في بيتكم الثاني.
