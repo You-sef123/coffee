@@ -13,7 +13,7 @@ const content = {
     heroSubtitle: "Where heritage meets modernity in every cup.",
     browseMenu: "Browse Menu",
     visitUs: "Visit Us Today",
-    storyTitle: "Our Story: A Passion Told",
+    storyTitle: "your Story: A Passion Told",
     storyText: 'At "Arabica Coffee", we don\'t just serve coffee, we tell a story rooted in the deep-seated traditions of Arabia. Our journey began with a passion for collecting the finest coffee beans and presenting them in a modern way that preserves their authenticity. Every cup is an invitation to taste the generosity of Arab hospitality.',
     discoverMore: "Discover More",
     fromMenuTitle: "From Our Menu",
@@ -48,7 +48,7 @@ const content = {
     heroSubtitle: "حيث يلتقي التراث بالحداثة في كل فنجان.",
     browseMenu: "تصفح القائمة",
     visitUs: "زرنا اليوم",
-    storyTitle: "قصتنا: شغف يُروى",
+    storyTitle: "قصتك: شغف يُروى",
     storyText: "في 'قهوة عربية'، نحن لا نقدم القهوة فقط، بل نروي قصة متجذرة في تقاليد الجزيرة العربية العريقة. رحلتنا بدأت بشغف جمع أجود حبوب البن وتقديمها بأسلوب عصري يحافظ على أصالتها. كل فنجان هو دعوة لتذوق كرم الضيافة العربية.",
     discoverMore: "اكتشف المزيد",
     fromMenuTitle: "من قائمتنا",
@@ -119,7 +119,7 @@ export default function Home() {
           <div className={`grid gap-8 md:grid-cols-2 md:gap-12 items-center`}>
             <div className={`space-y-4 text-center ${language === 'ar' ? 'md:text-right' : 'md:text-left'}`}>
               <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                {c.storyTitle}
+                aqibe
               </h2>
               <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                 {c.storyText}
